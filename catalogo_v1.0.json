@@ -1,0 +1,1180 @@
+{
+ "versao": "1.0",
+ "data": "2026-11-21",
+ "notas": "Transcrição literal da planilha original (153 itens).",
+ "categorias": [
+  {
+   "nome": "TAG EM TESTE",
+   "acoes": [
+    {
+     "nome": "TAG",
+     "itens": [
+      {
+       "id": "r5",
+       "num": "1.1",
+       "txt": "Na representação do equipamento, inserido TAG em Teste.",
+       "row": 5
+      },
+      {
+       "id": "r6",
+       "num": "1.2",
+       "txt": "Selecionado todos os pontos remotos do equipamento e texto \" Em atividade com o SCADA\"",
+       "row": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "PROTEÇÃO DE NEUTRO",
+   "acoes": [
+    {
+     "nome": "COMANDO DE BLOQUEIO",
+     "itens": [
+      {
+       "id": "r7",
+       "num": "2.1",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; - Estado do 50/51 Neutro: Bloqueado/Desbloqueado. ",
+       "row": 7
+      },
+      {
+       "id": "r8",
+       "num": "2.2",
+       "txt": "No pop-up Janela de Controle, comando de Bloquear em seguida Executar;",
+       "row": 8
+      },
+      {
+       "id": "r9",
+       "num": "2.3",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Estado do 50/51 Neutro - Coluna Mensagem: Comando emitido Bloquear.",
+       "row": 9
+      },
+      {
+       "id": "r10",
+       "num": "2.4",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: 50/51 Neutro - Coluna Mensagem: O comando discreto Bloqueado foi executado com sucesso.",
+       "row": 10
+      },
+      {
+       "id": "r11",
+       "num": "2.5",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação: 50/51 Neutro - Coluna Mensagem: Bloqueado ( Anormal - Mudança Comandada)",
+       "row": 11
+      }
+     ]
+    },
+    {
+     "nome": "COMANDO DE DESBLOQUEIO",
+     "itens": [
+      {
+       "id": "r12",
+       "num": "2.6",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; - Estado do 50/51 Neutro: Bloqueado/Desbloqueado. ",
+       "row": 12
+      },
+      {
+       "id": "r13",
+       "num": "2.7",
+       "txt": "No pop-up Janela de Controle, comando de Desbloquear em seguida Executar;",
+       "row": 13
+      },
+      {
+       "id": "r14",
+       "num": "2.8",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Estado do 50/51 Neutro - Coluna Mensagem: Comando emitido Desbloquear.",
+       "row": 14
+      },
+      {
+       "id": "r15",
+       "num": "2.9",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: 50/51 Neutro - Coluna Mensagem: O comando discreto Desbloquear foi executado com sucesso.",
+       "row": 15
+      },
+      {
+       "id": "r16",
+       "num": "2.10",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação: 50/51 Neutro - Coluna Mensagem: Desbloquear ( NORMAL - Mudança Comandada)",
+       "row": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "RELIGAMENTO AUTOMÁTICO",
+   "acoes": [
+    {
+     "nome": "COMANDO DE BLOQUEIO",
+     "itens": [
+      {
+       "id": "r17",
+       "num": "3.1",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; - Estado do 79 Religamento Automático: Bloqueado/Desbloqueado. ",
+       "row": 17
+      },
+      {
+       "id": "r18",
+       "num": "3.2",
+       "txt": "No pop-up Janela de Controle, comando de Bloquear em seguida Executar;",
+       "row": 18
+      },
+      {
+       "id": "r19",
+       "num": "3.3",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Estado do 79 Religamento Automático - Coluna Mensagem: Comando emitido Bloquear.",
+       "row": 19
+      },
+      {
+       "id": "r20",
+       "num": "3.4",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Estado do 79 Religamento Automático  - Coluna Mensagem: O comando discreto Bloqueado foi executado com sucesso.",
+       "row": 20
+      },
+      {
+       "id": "r21",
+       "num": "3.5",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação: Estado do 79 Religamento Automático - Coluna Mensagem: Bloqueado ( Anormal - Mudança Comandada)",
+       "row": 21
+      }
+     ]
+    },
+    {
+     "nome": "COMANDO DE DESBLOQUEIO",
+     "itens": [
+      {
+       "id": "r22",
+       "num": "3.6",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; - Estado do 79 Religamento Automático: Bloqueado/Desbloqueado. ",
+       "row": 22
+      },
+      {
+       "id": "r23",
+       "num": "3.7",
+       "txt": "Em Janela de Controle comando de Desbloquear em seguida Executar;",
+       "row": 23
+      },
+      {
+       "id": "r24",
+       "num": "3.8",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Estado do 79 Religamento Automático - Coluna Mensagem: Comando emitido Desbloquear.",
+       "row": 24
+      },
+      {
+       "id": "r25",
+       "num": "3.9",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Estado do 79 Religamento Automático  - Coluna Mensagem: O comando discreto Desbloqueado foi executado com sucesso.",
+       "row": 25
+      },
+      {
+       "id": "r26",
+       "num": "3.10",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação: Estado do 79 Religamento Automático - Coluna Mensagem: Desbloqueado( Anormal - Mudança Comandada)",
+       "row": 26
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "PROTEÇÃO DE SEF",
+   "acoes": [
+    {
+     "nome": "COMANDO DE BLOQUEIO",
+     "itens": [
+      {
+       "id": "r27",
+       "num": "4.1",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; - Estado do SEF - Neutro Sensível: Desabilitado/Habilitado.",
+       "row": 27
+      },
+      {
+       "id": "r28",
+       "num": "4.2",
+       "txt": "No pop-up Janela de Controle, comando de Desabilitar em seguida Executar;",
+       "row": 28
+      },
+      {
+       "id": "r29",
+       "num": "4.3",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Estado do SEF Neutro Sensível  - Coluna Mensagem: Comando emitido Desabilitar.",
+       "row": 29
+      },
+      {
+       "id": "r30",
+       "num": "4.4",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Estado do SEF Neutro Sensível  - Coluna Mensagem: O comando discreto Desabilitado foi executado com sucesso.",
+       "row": 30
+      },
+      {
+       "id": "r31",
+       "num": "4.5",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação: Estado do 79 Religamento Automático - Coluna Mensagem: Desabilitado( Anormal - Mudança Comandada)",
+       "row": 31
+      }
+     ]
+    },
+    {
+     "nome": "COMANDO DE DESBLOQUEIO",
+     "itens": [
+      {
+       "id": "r32",
+       "num": "4.6",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; - Estado do SEF - Neutro Sensível: Desabilitado/Habilitado.",
+       "row": 32
+      },
+      {
+       "id": "r33",
+       "num": "4.7",
+       "txt": "No pop-up Janela de Controle, comando de Habilitar em seguida Executar;",
+       "row": 33
+      },
+      {
+       "id": "r34",
+       "num": "4.8",
+       "txt": "Tensão Bucha Fase B",
+       "row": 34
+      },
+      {
+       "id": "r35",
+       "num": "4.9",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Estado do SEF Neutro Sensível  - Coluna Mensagem: Comando emitido Habilitar.",
+       "row": 35
+      },
+      {
+       "id": "r36",
+       "num": "4.10",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação: Estado do 79 Religamento Automático - Coluna Mensagem: Habilitado( NORMAL - Mudança Comandada)",
+       "row": 36
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "PROTEÇÃO (MODO CHAVE)",
+   "acoes": [
+    {
+     "nome": "COMANDO DE ATIVAR",
+     "itens": [
+      {
+       "id": "r37",
+       "num": "5.1",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; -  Ajuste de Proteção - Modo Chave - Desativado/Ativado",
+       "row": 37
+      },
+      {
+       "id": "r38",
+       "num": "5.2",
+       "txt": "No pop-up Janela de Controle, comando de Ativar em seguida Executar;",
+       "row": 38
+      },
+      {
+       "id": "r39",
+       "num": "5.3",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Ajuste de Proteção - Modo Chave - Coluna Mensagem: Comando emitido Ativar;",
+       "row": 39
+      },
+      {
+       "id": "r40",
+       "num": "5.4",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Estado do SEF Neutro Sensível  - Coluna Mensagem: O comando discreto Desabilitado foi executado com sucesso.",
+       "row": 40
+      },
+      {
+       "id": "r41",
+       "num": "5.5",
+       "txt": "Na tela Sumário de eventos, Coluna DenominaçãoAjuste de Proteção - Modo Chave - Coluna Mensagem: Ativado( Anormal - Mudança Comandada)",
+       "row": 41
+      }
+     ]
+    },
+    {
+     "nome": "COMANDO DE DESATIVAR",
+     "itens": [
+      {
+       "id": "r42",
+       "num": "5.6",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; -  Ajuste de Proteção - Modo Chave - Desativado/Ativado",
+       "row": 42
+      },
+      {
+       "id": "r43",
+       "num": "5.7",
+       "txt": "No pop-up Janela de Controle, no comando de Desativar em seguida Executar;",
+       "row": 43
+      },
+      {
+       "id": "r44",
+       "num": "5.8",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Ajuste de Proteção - Modo Chave - Coluna Mensagem: Comando emitido Desativar;",
+       "row": 44
+      },
+      {
+       "id": "r45",
+       "num": "5.9",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Ajuste de Proteção - Modo Chave  - Coluna Mensagem: O comando discreto Desativado foi executado com sucesso.",
+       "row": 45
+      },
+      {
+       "id": "r46",
+       "num": "5.10",
+       "txt": "Na tela Sumário de eventos, Coluna DenominaçãoAjuste de Proteção - Modo Chave - Coluna Mensagem: Desativado( NORMAL - Mudança Comandada)",
+       "row": 46
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "GRUPO DE PROTEÇÃO A (01)",
+   "acoes": [
+    {
+     "nome": "COMANDO DE EXECUTAR",
+     "itens": [
+      {
+       "id": "r47",
+       "num": "6.1",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; -  Ajuste de Proteção - Grupo de Ajuste Ativo - Grupo 1 ;",
+       "row": 47
+      },
+      {
+       "id": "r48",
+       "num": "6.2",
+       "txt": "No pop-up Janela de Controle, comando de Grupo 1 em seguida Executar;",
+       "row": 48
+      },
+      {
+       "id": "r49",
+       "num": "6.3",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Ajuste de Proteção - Grupo de Ajuste Ativo - Coluna Mensagem: Comando emitido Grupo 1;",
+       "row": 49
+      },
+      {
+       "id": "r50",
+       "num": "6.4",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Ajuste de Proteção - Grupo de Ajuste Ativo  - Coluna Mensagem: O comando discreto Grupo 1 foi executado com sucesso;",
+       "row": 50
+      },
+      {
+       "id": "r51",
+       "num": "6.5",
+       "txt": "Na tela Sumário de eventos, Coluna DenominaçãoAjuste de Proteção - Modo Chave - Coluna Mensagem: Grupo 1 ( NORMAL - Mudança Comandada);",
+       "row": 51
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "GRUPO DE PROTEÇÃO B (2)",
+   "acoes": [
+    {
+     "nome": "COMANDO DE EXECUTAR",
+     "itens": [
+      {
+       "id": "r52",
+       "num": "7.1",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; -  Ajuste de Proteção - Grupo de Ajuste Ativo - Grupo 2 ;",
+       "row": 52
+      },
+      {
+       "id": "r53",
+       "num": "7.2",
+       "txt": "No pop-up Janela de Controle, comando de Grupo 2 em seguida Executar;",
+       "row": 53
+      },
+      {
+       "id": "r54",
+       "num": "7.3",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Ajuste de Proteção - Grupo de Ajuste Ativo - Coluna Mensagem: Comando emitido Grupo 2;",
+       "row": 54
+      },
+      {
+       "id": "r55",
+       "num": "7.4",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Ajuste de Proteção - Grupo de Ajuste Ativo  - Coluna Mensagem: O comando discreto Grupo 2 foi executado com sucesso;",
+       "row": 55
+      },
+      {
+       "id": "r56",
+       "num": "7.5",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação: Ajuste de Proteção - Grupo de Ajuste Ativo - Coluna Mensagem: Grupo 2 ( NORMAL - Mudança Comandada);",
+       "row": 56
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "GRUPO DE PROTEÇÃO C (3)",
+   "acoes": [
+    {
+     "nome": "COMANDO DE EXECUTAR",
+     "itens": [
+      {
+       "id": "r57",
+       "num": "8.1",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; -  Ajuste de Proteção - Grupo de Ajuste Ativo - Grupo 3 ;",
+       "row": 57
+      },
+      {
+       "id": "r58",
+       "num": "8.2",
+       "txt": "No pop-up Janela de Controle, comando de Grupo 3 em seguida Executar;",
+       "row": 58
+      },
+      {
+       "id": "r59",
+       "num": "8.3",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Ajuste de Proteção - Grupo de Ajuste Ativo - Coluna Mensagem: Comando emitido Grupo 3;",
+       "row": 59
+      },
+      {
+       "id": "r60",
+       "num": "8.4",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Ajuste de Proteção - Grupo de Ajuste Ativo  - Coluna Mensagem: O comando discreto Grupo 3 foi executado com sucesso;",
+       "row": 60
+      },
+      {
+       "id": "r61",
+       "num": "8.5",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação Ajuste de Proteção - Grupo de Ajuste Ativo - Coluna Mensagem: Grupo 3 ( NORMAL - Mudança Comandada);",
+       "row": 61
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "GRUPO DE PROTEÇÃO D (4) SECC",
+   "acoes": [
+    {
+     "nome": "COMANDO DE EXECUTAR",
+     "itens": [
+      {
+       "id": "r62",
+       "num": "9.1",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; -  Ajuste de Proteção - Grupo de Ajuste Ativo - Grupo Seccionalizador ou Grupo 4;",
+       "row": 62
+      },
+      {
+       "id": "r63",
+       "num": "9.2",
+       "txt": "No pop-up Janela de Controle, comando de Grupo Seccionalizador ou Grupo 4 em seguida Executar;",
+       "row": 63
+      },
+      {
+       "id": "r64",
+       "num": "9.3",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Ajuste de Proteção - Grupo de Ajuste Ativo - Coluna Mensagem: Comando emitido Grupo Seccionalizador ou Grupo 4;",
+       "row": 64
+      },
+      {
+       "id": "r65",
+       "num": "9.4",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Ajuste de Proteção - Grupo de Ajuste Ativo  - Coluna Mensagem: O comando discreto Grupo Seccionalizador ou Grupo 4 foi executado com sucesso;",
+       "row": 65
+      },
+      {
+       "id": "r66",
+       "num": "9.5",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação Ajuste de Proteção - Grupo de Ajuste Ativo - Coluna Mensagem: Grupo Seccionalizador ou Grupo 4( NORMAL - Mudança Comandada);",
+       "row": 66
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "GRUPO DE PROTEÇÃO E (5)",
+   "acoes": [
+    {
+     "nome": "COMANDO DE EXECUTAR",
+     "itens": [
+      {
+       "id": "r67",
+       "num": "10.1",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; -  Ajuste de Proteção - Grupo de Ajuste Ativo - Grupo Seccionalizador ou Grupo 5;",
+       "row": 67
+      },
+      {
+       "id": "r68",
+       "num": "10.2",
+       "txt": "No pop-up Janela de Controle, comando de Grupo Seccionalizador ou Grupo 5 em seguida Executar;",
+       "row": 68
+      },
+      {
+       "id": "r69",
+       "num": "10.3",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Ajuste de Proteção - Grupo de Ajuste Ativo - Coluna Mensagem: Comando emitido Grupo Seccionalizador ou Grupo 5;",
+       "row": 69
+      },
+      {
+       "id": "r70",
+       "num": "10.4",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Ajuste de Proteção - Grupo de Ajuste Ativo  - Coluna Mensagem: O comando discreto Grupo Seccionalizador ou Grupo 5 foi executado com sucesso;",
+       "row": 70
+      },
+      {
+       "id": "r71",
+       "num": "10.5",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação Ajuste de Proteção - Grupo de Ajuste Ativo - Coluna Mensagem: Grupo Seccionalizador ou Grupo 5 ( NORMAL - Mudança Comandada);",
+       "row": 71
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "GRUPO DE PROTEÇÃO F (6)",
+   "acoes": [
+    {
+     "nome": "COMANDO DE EXECUTAR",
+     "itens": [
+      {
+       "id": "r72",
+       "num": "11.1",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; -  Ajuste de Proteção - Grupo de Ajuste Ativo - Grupo Seccionalizador ou Grupo 6;",
+       "row": 72
+      },
+      {
+       "id": "r73",
+       "num": "11.2",
+       "txt": "No pop-up Janela de Controle, comando de Grupo Seccionalizador ou Grupo 6 em seguida Executar;",
+       "row": 73
+      },
+      {
+       "id": "r74",
+       "num": "11.3",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Ajuste de Proteção - Grupo de Ajuste Ativo - Coluna Mensagem: Comando emitido Grupo Seccionalizador ou Grupo 6;",
+       "row": 74
+      },
+      {
+       "id": "r75",
+       "num": "11.4",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Ajuste de Proteção - Grupo de Ajuste Ativo  - Coluna Mensagem: O comando discreto Grupo Seccionalizador ou Grupo 6 foi executado com sucesso;",
+       "row": 75
+      },
+      {
+       "id": "r76",
+       "num": "11.5",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação Ajuste de Proteção - Grupo de Ajuste Ativo - Coluna Mensagem: Grupo Seccionalizador ou Grupo 6 ( NORMAL - Mudança Comandada);",
+       "row": 76
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "ABERTURA E FECHAMENTO",
+   "acoes": [
+    {
+     "nome": "COMANDO DE ABRIR",
+     "itens": [
+      {
+       "id": "r77",
+       "num": "10.1",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; - Estado do Disjuntor - Fechado/Aberto;",
+       "row": 77
+      },
+      {
+       "id": "r78",
+       "num": "10.2",
+       "txt": "No pop-up Janela de Controle, comando de Abrir em seguida Executar;",
+       "row": 78
+      },
+      {
+       "id": "r79",
+       "num": "10.3",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação:  Estado do Disjuntor - Coluna Mensagem: Comando emitido Abrir;",
+       "row": 79
+      },
+      {
+       "id": "r80",
+       "num": "10.4",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Estado do Disjuntor  - Coluna Mensagem: O comando discreto Abrir foi executado com sucesso;",
+       "row": 80
+      },
+      {
+       "id": "r81",
+       "num": "10.5",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação:Estado do Disjuntor - Coluna Mensagem: Aberto( Anormal - Mudança Comandada);",
+       "row": 81
+      },
+      {
+       "id": "r82",
+       "num": "10.6",
+       "txt": "Na tela do equipamento a figura do Religador vai para posição Aberto na cor predominante verde",
+       "row": 82
+      }
+     ]
+    },
+    {
+     "nome": "COMANDO DE FECHAR",
+     "itens": [
+      {
+       "id": "r83",
+       "num": "10.7",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; -  Estado do Disjuntor - Fechado/Aberto;",
+       "row": 83
+      },
+      {
+       "id": "r84",
+       "num": "10.8",
+       "txt": "No pop-up Janela de Controle, comando de Fechar em seguida Executar;",
+       "row": 84
+      },
+      {
+       "id": "r85",
+       "num": "10.9",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação:  Estado do Disjuntor - Coluna Mensagem: Comando emitido Fechar;",
+       "row": 85
+      },
+      {
+       "id": "r86",
+       "num": "10.10",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Estado do Disjuntor  - Coluna Mensagem: O comando discreto Fechar foi executado com sucesso;",
+       "row": 86
+      },
+      {
+       "id": "r87",
+       "num": "10.11",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação:Estado do Disjuntor - Coluna Mensagem: Fechar(Normal - Mudança Comandada);",
+       "row": 87
+      },
+      {
+       "id": "r88",
+       "num": "10.12",
+       "txt": "Na tela do equipamento a figura do Religador vai para posição Aberto na cor predominante Vermelho.",
+       "row": 88
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "BLOQUEIO MECÂNICO",
+   "acoes": [
+    {
+     "nome": "INSTRUÇÕES À EQUIPE",
+     "itens": [
+      {
+       "id": "r89",
+       "num": "11.1",
+       "txt": "Instruir a equipe fechar o equipamento e em seguida abrir o equipamento pela argola",
+       "row": 89
+      },
+      {
+       "id": "r90",
+       "num": "11.2",
+       "txt": "Na tela do equipamento a figura do Religador vai para posição Aberto",
+       "row": 90
+      },
+      {
+       "id": "r91",
+       "num": "11.3",
+       "txt": "Na tela do equipamento o texto da figura muda para ABERTO na cor predominante verde",
+       "row": 91
+      },
+      {
+       "id": "r92",
+       "num": "11.4",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação:  Estado do Disjuntor - Coluna Mensagem: Aberto (Anormal - Mudança não comandada)",
+       "row": 92
+      },
+      {
+       "id": "r93",
+       "num": "11.5",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação:Bloqueio Mecânico - Coluna Mensagem: Atuado (Anormal - Mudança);",
+       "row": 93
+      },
+      {
+       "id": "r94",
+       "num": "11.6",
+       "txt": "Na tela do equipamento o \"BLOQUEIO MECÂNICO\" Atuado",
+       "row": 94
+      }
+     ]
+    },
+    {
+     "nome": "COMANDO DE FECHAR ",
+     "itens": [
+      {
+       "id": "r95",
+       "num": "11.7",
+       "txt": "No pop-up Janela de Controle, comando de Fechar em seguida Executar;",
+       "row": 95
+      },
+      {
+       "id": "r96",
+       "num": "11.8",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação:  Estado do Disjuntor - Coluna Mensagem: Comando emitido Fechar;",
+       "row": 96
+      },
+      {
+       "id": "r97",
+       "num": "11.9",
+       "txt": "Comando para Fechado FALHOU devido a: O comando expirou. O estado atual é: Aberto",
+       "row": 97
+      },
+      {
+       "id": "r98",
+       "num": "11.10",
+       "txt": "EQUIPAMENTO NÃO DEVE FECHAR",
+       "row": 98
+      }
+     ]
+    },
+    {
+     "nome": "INSTRUÇÕES À EQUIPE",
+     "itens": [
+      {
+       "id": "r99",
+       "num": "11.11",
+       "txt": "  Instruir a equipe a normalizar a argola do equipamento (Desbloquear mecanicamente)",
+       "row": 99
+      },
+      {
+       "id": "r100",
+       "num": "11.12",
+       "txt": "Na tela do equipamento o \"BLOQUEIO MECÂNICO\" Desatuado",
+       "row": 100
+      }
+     ]
+    },
+    {
+     "nome": "COMANDO DE FECHAR ",
+     "itens": [
+      {
+       "id": "r101",
+       "num": "11.13",
+       "txt": "No pop-up Janela de Controle, comando de Fechar em seguida Executar;",
+       "row": 101
+      },
+      {
+       "id": "r102",
+       "num": "11.14",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação:  Estado do Disjuntor - Coluna Mensagem: Comando emitido Fechar;",
+       "row": 102
+      },
+      {
+       "id": "r103",
+       "num": "11.15",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Estado do Disjuntor  - Coluna Mensagem: O comando discreto Fechar foi executado com sucesso;",
+       "row": 103
+      },
+      {
+       "id": "r104",
+       "num": "11.16",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação:Estado do Disjuntor - Coluna Mensagem: Fechar(Normal - Mudança Comandada);",
+       "row": 104
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "ALIMENTAÇÃO AUXILIAR",
+   "acoes": [
+    {
+     "nome": "INSTRUÇÕES À EQUIPE",
+     "itens": [
+      {
+       "id": "r105",
+       "num": "12.1",
+       "txt": "Instruir a equipe a desligar o disjuntor de CA",
+       "row": 105
+      },
+      {
+       "id": "r106",
+       "num": "12.2",
+       "txt": "Na tela de Painel de controle Coluna Sinais/Proteção - Falha Alimentação CA - Desatuado/Atuado;",
+       "row": 106
+      },
+      {
+       "id": "r107",
+       "num": "12.3",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Falha Alimentação CA - Coluna Mensagem: Atudado(Anormal - Mudança)",
+       "row": 107
+      },
+      {
+       "id": "r108",
+       "num": "12.4",
+       "txt": "Instruir a equipe a Ligar o disjuntor de CA",
+       "row": 108
+      },
+      {
+       "id": "r109",
+       "num": "12.5",
+       "txt": "Na tela de Painel de controle Coluna Sinais/Proteção - Falha Alimentação CA - Desatuado/Atuado;",
+       "row": 109
+      },
+      {
+       "id": "r110",
+       "num": "12.6",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Falha Alimentação CA - Coluna Mensagem: Desatuado(NORMAL - Mudança)",
+       "row": 110
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "SUPERVISÃO DA BATERIA",
+   "acoes": [
+    {
+     "nome": "INSTRUÇÕES À EQUIPE",
+     "itens": [
+      {
+       "id": "r111",
+       "num": "13.1",
+       "txt": "Instruir a equipe a desligar o disjuntor de CC;",
+       "row": 111
+      },
+      {
+       "id": "r112",
+       "num": "13.2",
+       "txt": "Na tela de Painel de controle Coluna Sinais/Proteção - Falha Bateria - Desatuado/Atuado;",
+       "row": 112
+      },
+      {
+       "id": "r113",
+       "num": "13.3",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Falha Bateria - Coluna Mensagem: Atudado(Anormal - Mudança)",
+       "row": 113
+      },
+      {
+       "id": "r114",
+       "num": "13.4",
+       "txt": "Instruir a equipe a ligar o disjuntor de CC",
+       "row": 114
+      },
+      {
+       "id": "r115",
+       "num": "13.5",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Falha Bateria - Coluna Mensagem: Desatuado(NORMAL- Mudança)",
+       "row": 115
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "SUPERVISÃO DA COMUNICAÇÃO",
+   "acoes": [
+    {
+     "nome": "INSTRUÇÕES À EQUIPE",
+     "itens": [
+      {
+       "id": "r116",
+       "num": "14.1",
+       "txt": "Instruir a equipe a desligar o modem, rádio ou fibra ótica do equipamento",
+       "row": 116
+      },
+      {
+       "id": "r117",
+       "num": "14.2",
+       "txt": "Verificar se a comunicação acusa falha em no máximo 1 minuto e 30 segundos",
+       "row": 117
+      },
+      {
+       "id": "r118",
+       "num": "14.3",
+       "txt": "Na tela do equipamento o simbolo da antena ficará visível;",
+       "row": 118
+      },
+      {
+       "id": "r119",
+       "num": "14.4",
+       "txt": "Na tela do equipamento selecionado RTU e verfificado Offline. ",
+       "row": 119
+      },
+      {
+       "id": "r120",
+       "num": "14.5",
+       "txt": "Instruir a equipe a ligar o modem, rádio ou fibra ótica do equipamento",
+       "row": 120
+      },
+      {
+       "id": "r121",
+       "num": "14.6",
+       "txt": "Verificar se a comunicação retorna em no máximo 2 minutos",
+       "row": 121
+      },
+      {
+       "id": "r122",
+       "num": "14.7",
+       "txt": "Na tela do equipamento o simbolo da antena não será mais visível",
+       "row": 122
+      },
+      {
+       "id": "r123",
+       "num": "14.8",
+       "txt": "Na tela do equipamento selecionado RTU e verfificado ONLINE.",
+       "row": 123
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "CHECK DE TENSÃO",
+   "acoes": [
+    {
+     "nome": "HABILITAR CHECK DE TENSÃO",
+     "itens": [
+      {
+       "id": "r124",
+       "num": "15.1",
+       "txt": "Comandar o equipamento para estado de ABERTO.",
+       "row": 124
+      },
+      {
+       "id": "r125",
+       "num": "15.2",
+       "txt": "Na tela de Painel de controle clique em Estado da Verificação de Presença de Tensão Habilitar.",
+       "row": 125
+      },
+      {
+       "id": "r126",
+       "num": "15.3",
+       "txt": "  Na tela Sumário de eventos. Coluna Denominação: Estado da Verificação de Presença de Tensão - Habilitado (NORMAL- Mudança)",
+       "row": 126
+      },
+      {
+       "id": "r127",
+       "num": "15.4",
+       "txt": "  No pop-up Janela de Controle, comando de Fechar em seguida Executar;",
+       "row": 127
+      },
+      {
+       "id": "r128",
+       "num": "15.5",
+       "txt": "  EQUIPAMENTO NÃO DEVE FECHAR",
+       "row": 128
+      },
+      {
+       "id": "r129",
+       "num": "15.6",
+       "txt": "Na tela de Painel de controle clique em Estado da Verificação de Presença de Tensão Desabilitar.",
+       "row": 129
+      },
+      {
+       "id": "r130",
+       "num": "15.7",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Estado da Verificação de Presença de Tensão - Desabilitado(ANORMAL- Mudança)",
+       "row": 130
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "CARGA FRIA",
+   "acoes": [
+    {
+     "nome": "ATIVAR CARGA FRIA",
+     "itens": [
+      {
+       "id": "r131",
+       "num": "16.1",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; -   Estado do Modo Carga Fria - Ativado /Desativado;",
+       "row": 131
+      },
+      {
+       "id": "r132",
+       "num": "16.2",
+       "txt": "No pop-up Janela de Controle, comando de Ativar em seguida Executar;",
+       "row": 132
+      },
+      {
+       "id": "r133",
+       "num": "16.3",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação:  Estado do Modo Carga Fria - Coluna Mensagem: Comando emitido Ativar;",
+       "row": 133
+      },
+      {
+       "id": "r134",
+       "num": "16.4",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação:  Estado do Modo Carga Fria  - Coluna Mensagem: O comando discreto ativar foi executado com sucesso;",
+       "row": 134
+      },
+      {
+       "id": "r135",
+       "num": "16.5",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação: Estado do Modo Carga Fria - Coluna Mensagem: Ativado( Anormal - Mudança Comandada);",
+       "row": 135
+      }
+     ]
+    },
+    {
+     "nome": "DESATIVAR CARGA FRIA",
+     "itens": [
+      {
+       "id": "r136",
+       "num": "16.6",
+       "txt": "No pop-up Janela de Controle, comando de Desativar em seguida Executar;",
+       "row": 136
+      },
+      {
+       "id": "r137",
+       "num": "16.7",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação:  Estado do Modo Carga Fria - Coluna Mensagem: Comando emitido Desativar;",
+       "row": 137
+      },
+      {
+       "id": "r138",
+       "num": "16.8",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação:  Estado do Modo Carga Fria  - Coluna Mensagem: O comando discreto Desativar foi executado com sucesso;",
+       "row": 138
+      },
+      {
+       "id": "r139",
+       "num": "16.9",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação: Estado do Modo Carga Fria - Coluna Mensagem: Desativado( Anormal - Mudança Comandada);",
+       "row": 139
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "SEQUÊNCIA NEGATIVA",
+   "acoes": [
+    {
+     "nome": "COMANDO DE BLOQUEAR",
+     "itens": [
+      {
+       "id": "r140",
+       "num": "17.1",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; -   Estado do 51 Sequencia Negativa - Bloqueado /Desbloqueado;",
+       "row": 140
+      },
+      {
+       "id": "r141",
+       "num": "17.2",
+       "txt": "No pop-up Janela de Controle, comando de Bloqueado  em seguida Executar;",
+       "row": 141
+      },
+      {
+       "id": "r142",
+       "num": "17.3",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação: Estado do 51 Sequencia Negativa - Coluna Mensagem: Comando emitido Bloqueado;",
+       "row": 142
+      },
+      {
+       "id": "r143",
+       "num": "17.4",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação:  Estado do 51 Sequencia Negativa  - Coluna Mensagem: O comando discreto Bloqueado foi executado com sucesso;",
+       "row": 143
+      },
+      {
+       "id": "r144",
+       "num": "17.5",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação: Estado do 51 Sequencia Negativa - Coluna Mensagem: Bloqueado ( Anormal - Mudança Comandada);",
+       "row": 144
+      }
+     ]
+    },
+    {
+     "nome": "COMANDO DE DESBLOQUEAR",
+     "itens": [
+      {
+       "id": "r145",
+       "num": "17.6",
+       "txt": "No pop-up Janela de Controle, comando de Desbloqueado em seguida Executar;",
+       "row": 145
+      },
+      {
+       "id": "r146",
+       "num": "17.7",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação:  Estado do 51 Sequencia Negativa - Coluna Mensagem: Comando emitido Desbloqueado;",
+       "row": 146
+      },
+      {
+       "id": "r147",
+       "num": "17.8",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação:  Estado do 51 Sequencia Negativa  - Coluna Mensagem: O comando discreto Desbloqueado foi executado com sucesso;",
+       "row": 147
+      },
+      {
+       "id": "r148",
+       "num": "17.9",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação: Estado do 51 Sequencia Negativa - Coluna Mensagem: Desbloqueado ( Anormal - Mudança Comandada);",
+       "row": 148
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "32O SOBREPOTÊNCIA",
+   "acoes": [
+    {
+     "nome": "COMANDO DE BLOQUEAR",
+     "itens": [
+      {
+       "id": "r149",
+       "num": "18.1",
+       "txt": "Na tela de Painel de controle duplo clique no status de campo; -   Estado do 32O Sobrepotência - Bloqueado /Desbloqueado;",
+       "row": 149
+      },
+      {
+       "id": "r150",
+       "num": "18.2",
+       "txt": "No pop-up Janela de Controle, comando de Bloqueado  em seguida Executar;",
+       "row": 150
+      },
+      {
+       "id": "r151",
+       "num": "18.3",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação:  Estado do 32O Sobrepotência - Coluna Mensagem: Comando emitido Bloqueado;",
+       "row": 151
+      },
+      {
+       "id": "r152",
+       "num": "18.4",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação:  Estado do 32O Sobrepotência  - Coluna Mensagem: O comando discreto Bloqueado foi executado com sucesso;",
+       "row": 152
+      },
+      {
+       "id": "r153",
+       "num": "18.5",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação: Estado do 32O Sobrepotência - Coluna Mensagem: Bloqueado ( Anormal - Mudança Comandada);",
+       "row": 153
+      }
+     ]
+    },
+    {
+     "nome": "COMANDO DE DESBLOQUEAR",
+     "itens": [
+      {
+       "id": "r154",
+       "num": "18.6",
+       "txt": "No pop-up Janela de Controle, comando de Desbloqueado em seguida Executar;",
+       "row": 154
+      },
+      {
+       "id": "r155",
+       "num": "18.7",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação:  Estado do 32O Sobrepotência - Coluna Mensagem: Comando emitido Desbloqueado;",
+       "row": 155
+      },
+      {
+       "id": "r156",
+       "num": "18.8",
+       "txt": "Na tela Sumário de eventos. Coluna Denominação:  Estado do 32O Sobrepotência  - Coluna Mensagem: O comando discreto Desbloqueado foi executado com sucesso;",
+       "row": 156
+      },
+      {
+       "id": "r157",
+       "num": "18.9",
+       "txt": "Na tela Sumário de eventos, Coluna Denominação: Estado do 32O Sobrepotência - Coluna Mensagem: Desbloqueado ( Anormal - Mudança Comandada);",
+       "row": 157
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
